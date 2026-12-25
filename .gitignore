@@ -1,0 +1,18 @@
+# R session files
+.RData
+.Rhistory
+.Rapp.history
+.RDataTmp
+.Ruserdata
+
+# RStudio
+.Rproj.user/
+*.Rproj
+
+# Generated output
+output/
+Rplots.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
