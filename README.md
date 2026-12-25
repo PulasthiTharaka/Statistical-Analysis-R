@@ -1,7 +1,7 @@
-# Statistical Analysis R Lab
+# Statistical Analysis in R
 
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudio&logoColor=white)
+![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white)
 ![Statistics](https://img.shields.io/badge/Topic-Probability%20%26%20Statistics-4B8BBE?style=for-the-badge)
 ![Year](https://img.shields.io/badge/Year-2021-lightgrey?style=for-the-badge)
 
@@ -30,8 +30,8 @@ You need [R](https://cran.r-project.org/). RStudio is optional.
 Run every script **from the repository root**, because the data paths are relative:
 
 ```bash
-git clone https://github.com/PulasthiTharaka/Statistical-Analysis-R-Lab.git
-cd Statistical-Analysis-R-Lab
+git clone https://github.com/PulasthiTharaka/Statistical-Analysis-R.git
+cd Statistical-Analysis-R
 Rscript scripts/05_descriptive_statistics.R
 ```
 
