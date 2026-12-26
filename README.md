@@ -9,6 +9,12 @@ Nine short R scripts that work through the core of an applied probability and st
 
 > Originally written between July and November 2021 as undergraduate coursework. In 2026 the scripts were reorganised into one topic per file, and a few formula and path mistakes were corrected.
 
+## Features
+
+- One topic per script, from basic syntax to linear regression
+- Custom functions for the mode, outliers and grouped frequencies
+- Bar, pie, box and scatter plots, plus histograms
+
 ## Scripts
 
 | # | Script | Topics |
@@ -28,6 +34,10 @@ Nine short R scripts that work through the core of an applied probability and st
 ![Four plots: a grouped bar chart, a box plot with outliers, a histogram with a frequency polygon and a scatter plot with a regression line](docs/images/plots.png)
 
 Drawn by scripts 04, 05, 06 and 09.
+
+## Tech stack
+
+R (base packages only) · RStudio (optional)
 
 ## Getting started
 
