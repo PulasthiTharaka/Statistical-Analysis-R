@@ -23,6 +23,12 @@ Nine short R scripts that work through the core of an applied probability and st
 | 08 | [Sampling distributions](scripts/08_sampling_distributions.R) | Repeated sampling, behaviour of the sample mean |
 | 09 | [Correlation and regression](scripts/09_correlation_and_regression.R) | Pearson correlation, `lm`, ANOVA |
 
+## Sample output
+
+![Four plots: a grouped bar chart, a box plot with outliers, a histogram with a frequency polygon and a scatter plot with a regression line](docs/images/plots.png)
+
+Drawn by scripts 04, 05, 06 and 09.
+
 ## Getting started
 
 You need [R](https://cran.r-project.org/). RStudio is optional.
